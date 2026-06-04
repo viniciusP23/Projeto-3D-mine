@@ -6,7 +6,12 @@
     box-sizing: border-box;
 }
 
+body {
+    overflow-x: hidden;
+}
+
 .divPai {
+    width: 100vw;
     background-image: url(img/mine.webp);
     background-size: cover;
     color: rgba(255, 255, 255, 0.9);
@@ -16,6 +21,18 @@ h1,
 h2 {
     font-family: "Silkscreen", sans-serif;
     font-weight: 400;
+}
+
+.divAbelha {
+    width: 100vw;
+    position: absolute;
+    height: 200vh;
+
+    .abelha {
+        position: sticky;
+        top: 0;
+
+    }
 }
 
 section {
