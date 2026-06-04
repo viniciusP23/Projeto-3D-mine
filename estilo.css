@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Silkscreen:wght@400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.divPai {
+    background-image: url(img/mine.webp);
+    background-size: cover;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+h1,
+h2 {
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.mensagem {
+    background-color: rgb(85, 85, 85);
+    padding: 1vw 1.2vw;
+    border: 0.3vw solid black;
+    box-shadow: 3px 3px 0px rgba(255, 255, 255, 0.357) inset,
+        -3px -3px 0px rgba(255, 255, 255, 0.357) inset;
+    font-size: 1vw;
+}
+
+.sec1 {
+
+    h1 {
+        font-size: 10vw;
+        width: min-content;
+        -webkit-text-stroke: .3vw;
+        -webkit-text-stroke-color: black;
+    }
+}
+
+.sec2 {
+    align-items: end;
+    padding: 4vw;
+
+    h2 {
+        font-size: 7vw;
+        -webkit-text-stroke: .2vw;
+        -webkit-text-stroke-color: black;
+    }
+
+    h2:nth-child(1) {
+        text-align: end;
+    }
+}
+
+.sec3 {
+    font-size: 4vw;
+
+    h2 {
+        -webkit-text-stroke: .2vw;
+        -webkit-text-stroke-color: black;
+    }
+}
